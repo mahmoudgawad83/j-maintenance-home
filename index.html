@@ -217,7 +217,6 @@
       </div>
       <div class="orbit-wrap">
         <div class="orbit" id="orbit" role="group" aria-labelledby="orbitLabel"><span class="sr" id="orbitLabel" data-t="orbitLabel"></span></div>
-        <div class="legend" id="legend" role="group" aria-labelledby="legendLabel"><span class="sr" id="legendLabel" data-t="legendLabel"></span></div>
       </div>
     </div>
   </section>
@@ -365,7 +364,7 @@ function drawAll() {
   document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t[el.dataset.t]; });
   document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   document.getElementById('livePill').textContent = t.live.replace('{n}', APPS.length);
-  drawOrbit(); drawLegend(); drawGrid();
+  drawOrbit(); drawGrid();
 }
 
 // ── Idea dialog
